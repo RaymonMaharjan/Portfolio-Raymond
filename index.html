@@ -3,22 +3,58 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Raymond Maharjan | Computer Engineer &amp; Full Stack Developer</title>
-<meta name="description" content="Portfolio of Raymond Maharjan, a Nepal Engineering Council–registered computer engineer and full stack developer (MERN, Django, REST APIs, machine learning) based in Kathmandu.">
-<meta property="og:title" content="Raymond Maharjan – Computer Engineer · Full Stack Developer">
-<meta property="og:description" content="MERN, Django, REST APIs and applied machine learning. Based in Kathmandu, Nepal.">
+<title>Raymond Maharjan | Full Stack Developer &amp; Computer Engineer, Nepal</title>
+<meta name="description" content="NEC-registered computer engineer and full stack developer in Kathmandu, Nepal. MERN, Django, REST APIs and applied machine learning. See projects and get in touch.">
+<meta name="author" content="Raymond Maharjan">
+<link rel="canonical" href="https://www.raymondmaharjan.com.np/">
+<meta name="theme-color" content="#fbf8f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0f26" media="(prefers-color-scheme: dark)">
+
+<!-- Open Graph / social sharing (all URLs absolute) -->
 <meta property="og:type" content="website">
-<meta property="og:image" content="images/photo.jpeg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%232b3a8c'/%3E%3Ctext x='50' y='68' font-size='56' font-family='serif' font-weight='700' fill='%23f0a444' text-anchor='middle'%3ERM%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
+<meta property="og:site_name" content="Raymond Maharjan">
+<meta property="og:url" content="https://www.raymondmaharjan.com.np/">
+<meta property="og:title" content="Raymond Maharjan – Computer Engineer · Full Stack Developer">
+<meta property="og:description" content="MERN, Django, REST APIs and applied machine learning. NEC-registered engineer based in Kathmandu, Nepal.">
+<meta property="og:image" content="https://www.raymondmaharjan.com.np/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Raymond Maharjan, computer engineer and full stack developer, in front of the Himalayas">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Raymond Maharjan – Computer Engineer · Full Stack Developer">
+<meta name="twitter:description" content="MERN, Django, REST APIs and applied machine learning. NEC-registered engineer based in Kathmandu, Nepal.">
+<meta name="twitter:image" content="https://www.raymondmaharjan.com.np/images/og-image.jpg">
+<meta name="twitter:image:alt" content="Raymond Maharjan, computer engineer and full stack developer, in front of the Himalayas">
+
+<!-- Icons -->
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<!-- Structured data -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Person","@id":"https://www.raymondmaharjan.com.np/#person","name":"Raymond Maharjan","url":"https://www.raymondmaharjan.com.np/","image":"https://www.raymondmaharjan.com.np/images/portrait-576.webp","jobTitle":"Computer Engineer and Full Stack Developer","description":"NEC-registered computer engineer and full stack developer building with MERN, Django, REST APIs and applied machine learning.","address":{"@type":"PostalAddress","addressLocality":"Kathmandu","addressCountry":"NP"},"sameAs":["https://github.com/RaymonMaharjan","https://www.linkedin.com/in/raymond-maharjan-564801328"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Pokhara University"},"worksFor":{"@type":"Organization","name":"Health Insurance Board"},"knowsAbout":["MERN stack","Django","REST APIs","Machine learning","Software engineering education"]},
+ {"@type":"WebSite","@id":"https://www.raymondmaharjan.com.np/#website","url":"https://www.raymondmaharjan.com.np/","name":"Raymond Maharjan","inLanguage":"en","publisher":{"@id":"https://www.raymondmaharjan.com.np/#person"}}
+]}
+</script>
+
+<!-- Set theme + "js" flag before first paint (no flash, and content stays visible if JS is off) -->
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
+
+<!-- Performance: self-hosted fonts + hero image are the only things worth preloading -->
+<link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/webp" href="images/portrait-576.webp" imagesrcset="images/portrait-400.webp 400w, images/portrait-576.webp 576w" imagesizes="(max-width:640px) 70vw, 330px" fetchpriority="high">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<!-- icon sprite -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<!-- icon sprite (decorative) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="moon" viewBox="0 0 40 40"><path d="M27 4a17 17 0 1 0 9 26A14 14 0 0 1 27 4z" fill="currentColor" stroke="none"/></symbol>
   <symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></symbol>
   <symbol id="in" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.54h.05c.53-1 1.82-2.05 3.75-2.05 4 0 4.75 2.63 4.75 6.05V21h-4v-5.07c0-1.21-.02-2.77-1.69-2.77s-1.95 1.32-1.95 2.68V21h-4z"/></symbol>
@@ -32,37 +68,28 @@
   <symbol id="building" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></symbol>
   <symbol id="book" viewBox="0 0 24 24"><path d="M2 4h7a3 3 0 0 1 3 3v14a2 2 0 0 0-2-2H2zM22 4h-7a3 3 0 0 0-3 3v14a2 2 0 0 1 2-2h8z"/></symbol>
   <symbol id="board" viewBox="0 0 24 24"><path d="M2 3h20M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3M7 21l5-5 5 5"/></symbol>
-  <symbol id="sprout" viewBox="0 0 24 24"><path d="M7 20h10M10 20c5.5-2.5.8-6.4 3-10M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8zM14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></symbol>
-  <symbol id="pulse" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
-  <symbol id="bed" viewBox="0 0 24 24"><path d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8v9"/></symbol>
-  <symbol id="pen" viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol>
   <symbol id="layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7zM2 17l10 5 10-5M2 12l10 5 10-5"/></symbol>
   <symbol id="cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></symbol>
-  <symbol id="users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/><circle cx="9" cy="7" r="4"/></symbol>
   <symbol id="server" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></symbol>
-  <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
   <symbol id="bulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5M9 18h6M10 22h4"/></symbol>
   <symbol id="puzzle" viewBox="0 0 24 24"><path d="M19.4 11a2.5 2.5 0 1 0-2.4-3H14V5a2 2 0 0 0-2-2 2.5 2.5 0 1 0-3 2.4V8H5.8a2 2 0 0 0-2 2v3h2.5a2.5 2.5 0 1 1 0 5H3.8v3a2 2 0 0 0 2 2H9v-2.5a2.5 2.5 0 1 1 5 0V21h3a2 2 0 0 0 2-2v-3.2h-2.6a2.5 2.5 0 1 1 0-4.8z"/></symbol>
   <symbol id="download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
-  <symbol id="arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
   <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
   <symbol id="briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
   <symbol id="folder" viewBox="0 0 24 24"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.7-.9l-.8-1.2A2 2 0 0 0 7.9 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/></symbol>
   <symbol id="send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4zM22 2 11 13"/></symbol>
-  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></symbol>
   <symbol id="shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
   <symbol id="wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></symbol>
-  <symbol id="heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.2l7.8-7.7 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
 </svg>
 
-<div class="progress" id="progress"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
 <div class="bg-shiva" aria-hidden="true"></div>
 <canvas id="dust" aria-hidden="true"></canvas>
 
 <header class="nav" id="nav">
-  <a href="#home" class="logo" aria-label="Raymond Maharjan – home"><i class="logo-om">ॐ</i><b>Raymond</b></a>
-  <nav>
-    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  <a href="#home" class="logo"><i class="logo-om" aria-hidden="true">ॐ</i><b>Raymond</b></a>
+  <nav aria-label="Primary">
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
     <ul id="menu">
       <li><a href="#about">About</a></li>
       <li><a href="#experience">Experience</a></li>
@@ -74,143 +101,145 @@
     </ul>
   </nav>
   <div class="nav-actions">
-    <button class="icon-btn" id="theme" aria-label="Switch light / night theme" title="Light / Night">
-      <svg class="i sun"><use href="#sun"/></svg>
-      <svg class="moon-i" width="18" height="18"><use href="#moon"/></svg>
+    <button class="icon-btn" id="theme" type="button" aria-label="Switch to night theme" title="Light / Night">
+      <svg class="i sun" aria-hidden="true" focusable="false"><use href="#sun"/></svg>
+      <svg class="moon-i" width="18" height="18" aria-hidden="true" focusable="false"><use href="#moon"/></svg>
     </button>
-    <a class="btn small" href="Raymond_Maharjan_Resume.pdf" download><svg class="i"><use href="#download"/></svg> Resume</a>
+    <a class="btn small" href="Raymond_Maharjan_Resume.pdf" download><svg class="i" aria-hidden="true" focusable="false"><use href="#download"/></svg> Resume</a>
   </div>
 </header>
 
-<main>
-<!-- HERO -->
-<section class="hero" id="home">
-  <svg class="moon-deco" width="64" height="64"><use href="#moon"/></svg>
+<main id="main" tabindex="-1">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home" aria-labelledby="hero-title">
+  <svg class="moon-deco" width="64" height="64" aria-hidden="true" focusable="false"><use href="#moon"/></svg>
   <div class="hero-text">
-    <p class="om reveal">ॐ नमः शिवाय</p>
-    <span class="badge reveal"><i></i> Available for software developer roles</span>
-    <h1 class="reveal">Namaste, I'm <span class="grad">Raymond Maharjan</span></h1>
-    <h2 class="reveal">I'm a <span id="typed"></span><span class="cursor">|</span></h2>
-    <p class="lead reveal">Computer Engineering graduate and Nepal Engineering Council–registered engineer. I build end‑to‑end web products, from secure backends and databases to responsive interfaces, and I enjoy teaching what I learn.</p>
-    <div class="cta reveal">
-      <a class="btn" href="#projects"><svg class="i"><use href="#layers"/></svg> Explore my work</a>
-      <a class="btn ghost" href="#contact"><svg class="i"><use href="#send"/></svg> Let's talk</a>
+    <p class="om hero-in" lang="sa">ॐ नमः शिवाय</p>
+    <p class="badge hero-in"><i aria-hidden="true"></i> Available for software developer roles</p>
+    <h1 class="hero-in" id="hero-title">Namaste, I'm <span class="grad">Raymond Maharjan</span></h1>
+    <!-- Readable without JS: static text is the default; script.js only animates it. -->
+    <p class="role hero-in">I'm a <span id="typed">Computer Engineer &amp; Full Stack Developer</span><span class="cursor" aria-hidden="true">|</span></p>
+    <p class="lead hero-in">Computer Engineering graduate and Nepal Engineering Council–registered engineer. I build end‑to‑end web products, from secure backends and databases to responsive interfaces, and I enjoy teaching what I learn.</p>
+    <div class="cta hero-in">
+      <a class="btn" href="#projects"><svg class="i" aria-hidden="true" focusable="false"><use href="#layers"/></svg> Explore my work</a>
+      <a class="btn ghost" href="#contact"><svg class="i" aria-hidden="true" focusable="false"><use href="#send"/></svg> Let's talk</a>
     </div>
-    <div class="socials reveal">
-      <a href="https://github.com/RaymonMaharjan" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i fill"><use href="#gh"/></svg></a>
-      <a href="https://linkedin.com/in/raymond-maharjan-564801328" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i fill"><use href="#in"/></svg></a>
-      <a href="mailto:raymonmaharjan4@gmail.com" aria-label="Email"><svg class="i"><use href="#mail"/></svg></a>
-      <span class="loc"><svg class="i"><use href="#pin"/></svg> Kathmandu, Nepal</span>
+    <div class="socials hero-in">
+      <a href="https://github.com/RaymonMaharjan" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)"><svg class="i" aria-hidden="true" focusable="false"><use href="#gh"/></svg></a>
+      <a href="https://www.linkedin.com/in/raymond-maharjan-564801328" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)"><svg class="i" aria-hidden="true" focusable="false"><use href="#in"/></svg></a>
+      <a href="mailto:raymonmaharjan4@gmail.com" aria-label="Email Raymond"><svg class="i" aria-hidden="true" focusable="false"><use href="#mail"/></svg></a>
+      <span class="loc"><svg class="i" aria-hidden="true" focusable="false"><use href="#pin"/></svg> Kathmandu, Nepal</span>
     </div>
   </div>
 
-  <div class="hero-visual reveal">
-    <svg class="mandala" viewBox="0 0 400 400" aria-hidden="true">
+  <div class="hero-visual hero-in">
+    <svg class="mandala" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
       <circle cx="200" cy="200" r="196" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 9" stroke-linecap="round"/>
       <circle cx="200" cy="200" r="178" fill="none" stroke="currentColor" stroke-width=".8" opacity=".6"/>
       <g id="petals" fill="none" stroke="currentColor" stroke-width=".9" opacity=".7"></g>
     </svg>
     <div class="arch">
-      <img src="images/photo.jpeg" alt="Portrait of Raymond Maharjan with the Annapurna Himalayan range behind him" width="1376" height="768" fetchpriority="high">
+      <img src="images/portrait-576.webp" srcset="images/portrait-400.webp 400w, images/portrait-576.webp 576w" sizes="(max-width:640px) 70vw, 330px" width="576" height="768" fetchpriority="high" decoding="async" alt="Portrait of Raymond Maharjan, standing in front of the snow-capped Annapurna range in Nepal">
     </div>
-    <div class="float-card c1" data-depth="14"><svg class="i"><use href="#shield"/></svg><span><b>NEC</b> Registered Engineer</span></div>
-    <div class="float-card c2" data-depth="-10"><svg class="i"><use href="#layers"/></svg><span><b>MERN</b> · Django · ML</span></div>
-    <div class="float-card c3" data-depth="18"><svg class="i"><use href="#cap"/></svg><span><b>3.57</b> / 4.00 CGPA</span></div>
-    <span class="tb t1" data-depth="22"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/react/react-original.svg" alt="React" onerror="this.parentNode.remove()"></span>
-    <span class="tb t2" data-depth="-18"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/nodejs/nodejs-original.svg" alt="Node.js" onerror="this.parentNode.remove()"></span>
-    <span class="tb t3" data-depth="16"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/mongodb/mongodb-original.svg" alt="MongoDB" onerror="this.parentNode.remove()"></span>
-    <span class="tb t4" data-depth="-24"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/python/python-original.svg" alt="Python" onerror="this.parentNode.remove()"></span>
+    <div class="float-card c1" data-depth="14"><svg class="i" aria-hidden="true" focusable="false"><use href="#shield"/></svg><span><b>NEC</b> Registered Engineer</span></div>
+    <div class="float-card c2" data-depth="-10"><svg class="i" aria-hidden="true" focusable="false"><use href="#layers"/></svg><span><b>MERN</b> · Django · ML</span></div>
+    <div class="float-card c3" data-depth="18"><svg class="i" aria-hidden="true" focusable="false"><use href="#board"/></svg><span><b>OOSE</b> Lecturer, 2024</span></div>
+    <span class="tb t1" data-depth="22"><img src="images/tech/react.svg" width="32" height="32" alt="" decoding="async"></span>
+    <span class="tb t2" data-depth="-18"><img src="images/tech/nodejs.svg" width="32" height="32" alt="" decoding="async"></span>
+    <span class="tb t3" data-depth="16"><img src="images/tech/mongodb.svg" width="32" height="32" alt="" decoding="async"></span>
+    <span class="tb t4" data-depth="-24"><img src="images/tech/python.svg" width="32" height="32" alt="" decoding="async"></span>
   </div>
 
-  <svg class="mountains" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+  <svg class="mountains" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true" focusable="false">
     <path class="m3" d="M0 220V140l110-60 90 40 120-90 100 70 120-50 140 100 130-80 150 60 110-70 130 70 120-50 120 60H1440V220z"/>
     <path class="m2" d="M0 220V170l140-50 100 50 150-80 120 70 140-60 110 60 160-70 130 60 150-60 120 50 110-30H1440V220z"/>
     <path class="m1" d="M0 220V190l160-40 130 40 170-50 150 50 170-30 140 40 150-40 140 30 130-20H1440V220z"/>
   </svg>
 </section>
 
-<!-- STATS -->
-<section class="stats">
-  <div class="stat reveal"><span class="s-ico"><svg class="i"><use href="#server"/></svg></span><b data-count="25" data-suffix="+">0</b><span>REST API endpoints built</span></div>
-  <div class="stat reveal"><span class="s-ico"><svg class="i"><use href="#folder"/></svg></span><b data-count="4">0</b><span>Full projects delivered</span></div>
-  <div class="stat reveal"><span class="s-ico"><svg class="i"><use href="#users"/></svg></span><b data-count="8">0</b><span>Developers in team project</span></div>
-  <div class="stat reveal"><span class="s-ico"><svg class="i"><use href="#target"/></svg></span><b data-count="3.57" data-decimals="2">0</b><span>CGPA out of 4.00</span></div>
+<!-- ============ STATS (final numbers are in the HTML; JS only animates them) ============
+     Stronger replacement for "8 developers in team project" — all verifiable from the CV.
+     More options in the hand-off notes. CGPA now appears only in Education. -->
+<section class="stats" aria-label="Highlights">
+  <div class="stat reveal"><span class="s-ico"><svg class="i" aria-hidden="true" focusable="false"><use href="#server"/></svg></span><b data-count="25" data-suffix="+">25+</b><p>REST API endpoints built for Krishi Nest</p></div>
+  <div class="stat reveal"><span class="s-ico"><svg class="i" aria-hidden="true" focusable="false"><use href="#shield"/></svg></span><b data-count="3">3</b><p>Role‑based access levels secured with JWT</p></div>
+  <div class="stat reveal"><span class="s-ico"><svg class="i" aria-hidden="true" focusable="false"><use href="#layers"/></svg></span><b data-count="8">8</b><p>MongoDB collections designed with Mongoose</p></div>
+  <div class="stat reveal"><span class="s-ico"><svg class="i" aria-hidden="true" focusable="false"><use href="#folder"/></svg></span><b data-count="4">4</b><p>Projects delivered, from web apps to deep learning</p></div>
 </section>
 
-<!-- ABOUT -->
-<section id="about">
-  <div class="sec-head reveal" data-word="About"><span class="eyebrow"><svg class="i"><use href="#user"/></svg> About me</span><h3>Building with <span class="grad">focus and discipline</span></h3><div class="tripundra"><i></i><i></i><i></i><u></u></div></div>
+<!-- ============ ABOUT ============ -->
+<section id="about" aria-labelledby="h-about">
+  <div class="sec-head reveal" data-word="About"><p class="eyebrow"><svg class="i" aria-hidden="true" focusable="false"><use href="#user"/></svg> About me</p><h2 id="h-about">Building with <span class="grad">focus and discipline</span></h2><div class="tripundra" aria-hidden="true"><i></i><i></i><i></i><u></u></div></div>
   <div class="about reveal">
     <figure class="about-photo">
-      <img src="images/photo.jpeg" alt="Raymond Maharjan standing in front of the Himalayas" loading="lazy">
-      <figcaption><svg class="i"><use href="#pin"/></svg> Kathmandu, Nepal</figcaption>
-      <span class="ap-badge"><svg class="i"><use href="#shield"/></svg> NEC Registered</span>
+      <img src="images/about-614.webp" srcset="images/about-430.webp 430w, images/about-614.webp 614w" sizes="(max-width:640px) 90vw, 430px" width="614" height="768" loading="lazy" decoding="async" alt="Raymond Maharjan smiling slightly, arms folded in front of him, with Himalayan hills behind">
+      <figcaption><svg class="i" aria-hidden="true" focusable="false"><use href="#pin"/></svg> Kathmandu, Nepal</figcaption>
+      <span class="ap-badge"><svg class="i" aria-hidden="true" focusable="false"><use href="#shield"/></svg> NEC Registered</span>
     </figure>
     <div class="about-body">
       <p>I'm a Bachelor of Computer Engineering graduate with hands‑on experience in full‑stack web development, machine learning and database‑driven application design. I work across the MERN stack, Django and REST API development, and I've delivered solutions end to end, from backend architecture and authentication systems to responsive frontend interfaces.</p>
       <p>I'm registered with the Nepal Engineering Council, currently work as an IT Assistant at the Health Insurance Board, and have taught Object‑Oriented Software Engineering at undergraduate level. I'm eager to contribute as a software developer in a dynamic team, learn under mentorship, and build innovative, user‑focused products.</p>
       <div class="about-cards">
-        <div class="mini"><div class="ico"><svg class="i"><use href="#layers"/></svg></div><div><h4>Full Stack Development</h4><p>React, Next.js, Node, Express, Django, MongoDB, SQL.</p></div></div>
-        <div class="mini"><div class="ico"><svg class="i"><use href="#cpu"/></svg></div><div><h4>Applied Machine Learning</h4><p>CNN and ResNet50 transfer learning with TensorFlow.</p></div></div>
-        <div class="mini"><div class="ico"><svg class="i"><use href="#board"/></svg></div><div><h4>Teaching &amp; Mentoring</h4><p>Project‑based learning for undergraduate engineers.</p></div></div>
+        <div class="mini"><div class="ico"><svg class="i" aria-hidden="true" focusable="false"><use href="#layers"/></svg></div><div><h3>Full Stack Development</h3><p>React, Next.js, Node, Express, Django, MongoDB, SQL.</p></div></div>
+        <div class="mini"><div class="ico"><svg class="i" aria-hidden="true" focusable="false"><use href="#cpu"/></svg></div><div><h3>Applied Machine Learning</h3><p>CNN and ResNet50 transfer learning with TensorFlow.</p></div></div>
+        <div class="mini"><div class="ico"><svg class="i" aria-hidden="true" focusable="false"><use href="#board"/></svg></div><div><h3>Teaching &amp; Mentoring</h3><p>Project‑based learning for undergraduate engineers.</p></div></div>
       </div>
     </div>
   </div>
+
+  <!-- Compact Panchakshari card (replaces the large five-syllable section) -->
+  <aside class="mantra-card reveal" aria-label="Panchakshari mantra">
+    <p class="mc-title" lang="sa">ॐ नमः शिवाय</p>
+    <ul class="mc-list">
+      <li><b lang="sa">न</b> Na · Earth</li><li><b lang="sa">म</b> Ma · Water</li><li><b lang="sa">शि</b> Shi · Fire</li><li><b lang="sa">वा</b> Va · Air</li><li><b lang="sa">य</b> Ya · Space</li>
+    </ul>
+    <p class="mc-motto">Build with discipline. Learn with humility. Share with generosity.</p>
+  </aside>
 </section>
 
-<!-- MANTRA -->
-<section class="mantra reveal" aria-label="Panchakshari mantra">
-  <p class="m-top">पञ्चाक्षरी मन्त्र · The five syllables</p>
-  <div class="m-row">
-    <div><b>न</b><span>Na</span><em>Earth</em></div>
-    <div><b>म</b><span>Ma</span><em>Water</em></div>
-    <div><b>शि</b><span>Shi</span><em>Fire</em></div>
-    <div><b>वा</b><span>Va</span><em>Air</em></div>
-    <div><b>य</b><span>Ya</span><em>Space</em></div>
-  </div>
-  <p class="m-bot">Build with discipline. Learn with humility. Share with generosity.</p>
-</section>
-
-<!-- EXPERIENCE -->
-<section id="experience" class="alt">
+<!-- ============ EXPERIENCE ============
+     Bullets use only facts from the CV. To add a real metric later, append it to the sentence
+     (e.g. "…supporting 120 staff."). -->
+<section id="experience" class="alt" aria-labelledby="h-exp">
   <div class="inner">
-  <div class="sec-head reveal" data-word="Experience"><span class="eyebrow"><svg class="i"><use href="#briefcase"/></svg> Experience</span><h3>My professional <span class="grad">journey</span></h3><div class="tripundra"><i></i><i></i><i></i><u></u></div></div>
-  <div class="tabs reveal" role="tablist">
-    <button class="tab active" data-filter="all">All</button>
-    <button class="tab" data-filter="tech">Technical</button>
-    <button class="tab" data-filter="teach">Teaching</button>
+  <div class="sec-head reveal" data-word="Experience"><p class="eyebrow"><svg class="i" aria-hidden="true" focusable="false"><use href="#briefcase"/></svg> Experience</p><h2 id="h-exp">My professional <span class="grad">journey</span></h2><div class="tripundra" aria-hidden="true"><i></i><i></i><i></i><u></u></div></div>
+  <div class="tabs reveal" role="group" aria-label="Filter experience">
+    <button class="tab" type="button" data-filter="all" aria-pressed="true">All</button>
+    <button class="tab" type="button" data-filter="tech" aria-pressed="false">Technical</button>
+    <button class="tab" type="button" data-filter="teach" aria-pressed="false">Teaching</button>
   </div>
   <div class="timeline">
     <article class="t-item reveal" data-type="tech">
-      <div class="dot"><svg class="i"><use href="#building"/></svg></div>
+      <div class="dot" aria-hidden="true"><svg class="i" aria-hidden="true" focusable="false"><use href="#building"/></svg></div>
       <div class="card">
-        <div class="meta"><span class="tag">Technical</span><time>2026 – Present</time></div>
-        <h4>IT Assistant</h4><p class="org">Health Insurance Board, Kathmandu</p>
+        <div class="meta"><span class="tag">Technical</span><time datetime="2026">2026 – Present</time></div>
+        <h3>IT Assistant</h3><p class="org">Health Insurance Board, Kathmandu</p>
         <ul>
-          <li>Manage and maintain IT infrastructure, system databases and networks; provide technical support for board management systems and digital record‑keeping.</li>
-          <li>Support implementation and monitoring of online insurance health portals and software applications.</li>
+          <li>Maintain the IT infrastructure, databases and networks behind the board's management systems and digital record‑keeping, and give staff day‑to‑day technical support.</li>
+          <li>Support the rollout and monitoring of online health‑insurance portals and software applications.</li>
         </ul>
       </div>
     </article>
     <article class="t-item reveal" data-type="tech">
-      <div class="dot"><svg class="i"><use href="#code"/></svg></div>
+      <div class="dot" aria-hidden="true"><svg class="i" aria-hidden="true" focusable="false"><use href="#code"/></svg></div>
       <div class="card">
-        <div class="meta"><span class="tag">Technical</span><time>2026</time></div>
-        <h4>MERN/MEAN Full Stack Developer (Intern)</h4><p class="org">Code IT, Dharan, Nepal</p>
+        <div class="meta"><span class="tag">Technical</span><time datetime="2026">2026</time></div>
+        <h3>MERN/MEAN Full Stack Developer (Intern)</h3><p class="org">Code IT, Dharan, Nepal</p>
         <ul>
-          <li>Built responsive frontends with React.js and Next.js and backend REST APIs with Node.js and Express.js, including MongoDB schema design and CRUD operations.</li>
-          <li>Deployed and version‑controlled projects using Git, GitHub, Vercel, Netlify and Render in an agile team environment.</li>
+          <li>Built responsive React.js and Next.js frontends and Node.js/Express.js REST APIs, designing MongoDB schemas and CRUD operations.</li>
+          <li>Deployed projects to Vercel, Netlify and Render and managed code with Git and GitHub in an agile team.</li>
         </ul>
       </div>
     </article>
     <article class="t-item reveal" data-type="teach">
-      <div class="dot"><svg class="i"><use href="#board"/></svg></div>
+      <div class="dot" aria-hidden="true"><svg class="i" aria-hidden="true" focusable="false"><use href="#board"/></svg></div>
       <div class="card">
-        <div class="meta"><span class="tag teach">Teaching</span><time>2024</time></div>
-        <h4>Lecturer</h4><p class="org">Cosmos College of Management and Technology</p>
+        <div class="meta"><span class="tag teach">Teaching</span><time datetime="2024">2024</time></div>
+        <h3>Lecturer</h3><p class="org">Cosmos College of Management and Technology</p>
         <ul>
-          <li>Taught Object‑Oriented Software Engineering to undergraduate students, covering UML, design patterns and software lifecycle models.</li>
-          <li>Mentored students through project‑based learning, fostering critical thinking and practical problem‑solving in software development.</li>
+          <li>Taught Object‑Oriented Software Engineering (UML, design patterns, software lifecycle models) to undergraduate students.</li>
+          <li>Mentored project‑based learning that connected theory to working software.</li>
         </ul>
       </div>
     </article>
@@ -218,149 +247,231 @@
   </div>
 </section>
 
-<!-- TEACHING -->
-<section id="teaching">
-  <div class="sec-head reveal" data-word="Teaching"><span class="eyebrow"><svg class="i"><use href="#book"/></svg> Teaching</span><h3>Sharing knowledge in the <span class="grad">classroom</span></h3><div class="tripundra"><i></i><i></i><i></i><u></u></div></div>
+<!-- ============ TEACHING ============ -->
+<section id="teaching" aria-labelledby="h-teach">
+  <div class="sec-head reveal" data-word="Teaching"><p class="eyebrow"><svg class="i" aria-hidden="true" focusable="false"><use href="#book"/></svg> Teaching</p><h2 id="h-teach">Sharing knowledge in the <span class="grad">classroom</span></h2><div class="tripundra" aria-hidden="true"><i></i><i></i><i></i><u></u></div></div>
   <div class="teach-grid">
     <div class="teach-hero reveal">
-      <svg class="th-ico i"><use href="#board"/></svg>
+      <svg class="th-ico i" aria-hidden="true" focusable="false"><use href="#board"/></svg>
       <span class="tag teach">Lecturer · 2024</span>
-      <h4>Object‑Oriented Software Engineering</h4>
+      <h3>Object‑Oriented Software Engineering</h3>
       <p>Undergraduate course at Cosmos College of Management and Technology (Pokhara University), where theory met real projects.</p>
-      <div class="stack"><span>UML</span><span>Design Patterns</span><span>Software Lifecycle Models</span></div>
+      <ul class="stack"><li>UML</li><li>Design Patterns</li><li>Software Lifecycle Models</li></ul>
     </div>
-    <div class="teach-card reveal"><div class="ico"><svg class="i"><use href="#puzzle"/></svg></div><h4>Project‑based learning</h4><p>Students learn by building, applying concepts directly to software projects.</p></div>
-    <div class="teach-card reveal"><div class="ico"><svg class="i"><use href="#bulb"/></svg></div><h4>Critical thinking</h4><p>Mentoring that builds practical problem‑solving skills in software development.</p></div>
+    <div class="teach-card reveal"><div class="ico"><svg class="i" aria-hidden="true" focusable="false"><use href="#puzzle"/></svg></div><h3>Project‑based learning</h3><p>Students learn by building, applying concepts directly to software projects.</p></div>
+    <div class="teach-card reveal"><div class="ico"><svg class="i" aria-hidden="true" focusable="false"><use href="#bulb"/></svg></div><h3>Critical thinking</h3><p>Mentoring that builds practical problem‑solving skills in software development.</p></div>
   </div>
 </section>
 
-<!-- PROJECTS -->
-<section id="projects" class="alt">
+<!-- ============ PROJECTS ============
+     Card anatomy: Problem → What I built → Tech → Result.
+     Screenshots: replace the files in images/projects/ (same names, 1200×600 WebP + JPG, and a 600-wide WebP),
+     then update the alt text.  Links: replace each "#TODO-…" href; until then the button shows as "coming soon". -->
+<section id="projects" class="alt" aria-labelledby="h-proj">
   <div class="inner">
-  <div class="sec-head reveal" data-word="Projects"><span class="eyebrow"><svg class="i"><use href="#folder"/></svg> Projects</span><h3>Things I've <span class="grad">built</span></h3><div class="tripundra"><i></i><i></i><i></i><u></u></div></div>
-  <div class="tabs reveal">
-    <button class="tab active" data-pf="all">All</button>
-    <button class="tab" data-pf="fullstack">Full Stack</button>
-    <button class="tab" data-pf="ml">Machine Learning</button>
-  </div>
-  <div class="projects">
-    <article class="project featured reveal tilt" data-cat="fullstack">
-      <div class="p-cover photo"><img src="images/krishi-nest.svg" alt="Farmers market stall with fresh produce in front of Himalayan terraced fields, with an add-to-cart card" loading="lazy"><span class="p-year">2025 · Team of 8</span></div>
-      <h4>Krishi Nest</h4>
+  <div class="sec-head reveal" data-word="Projects"><p class="eyebrow"><svg class="i" aria-hidden="true" focusable="false"><use href="#folder"/></svg> Projects</p><h2 id="h-proj">Things I've <span class="grad">built</span></h2><div class="tripundra" aria-hidden="true"><i></i><i></i><i></i><u></u></div></div>
+
+  <!-- Featured -->
+  <article class="project featured reveal" aria-labelledby="p-krishi">
+    <figure class="p-media">
+      <img src="images/projects/krishi-nest-1200.webp" srcset="images/projects/krishi-nest-600.webp 600w, images/projects/krishi-nest-1200.webp 1200w" sizes="(max-width:980px) 92vw, 640px" width="1200" height="600" loading="lazy" decoding="async" alt="Illustration of a Nepali farmers' market stall in front of terraced Himalayan fields, with an add-to-cart card. TODO: replace with a real Krishi Nest screenshot.">
+      <figcaption class="p-year">2025 · Team of 8</figcaption>
+    </figure>
+    <div class="p-body">
+      <p class="p-kicker">Featured project</p>
+      <h3 id="p-krishi">Krishi Nest</h3>
       <p class="sub">Nepal Local Farmers Market Platform</p>
-      <p>A full‑stack MERN e‑commerce platform connecting local Nepali farmers directly with buyers, eliminating middlemen and ensuring fair prices for agricultural produce.</p>
-      <div class="stack"><span>Node.js</span><span>Express.js</span><span>React.js</span><span>MongoDB</span><span>JWT</span><span>Cloudinary</span><span>Khalti</span></div>
-      <button class="more" data-open>View details <svg class="i"><use href="#arrow"/></svg></button>
-      <div class="details" hidden>
-        <ul>
-          <li>Developed a complete RESTful backend with Node.js and Express.js comprising 25+ API endpoints covering authentication, products, cart, orders, payments and admin management.</li>
-          <li>Implemented JWT authentication with bcrypt password hashing, role‑based access control for three roles (Farmer, Buyer, Admin) and RegEx input validation.</li>
-          <li>Designed 8 MongoDB collections (User, Product, Order, Cart, OrderItem, Review, Payment, Delivery) with Mongoose schemas and relational references.</li>
-          <li>Integrated Cloudinary image uploads via Multer and the Khalti payment gateway for secure digital transactions.</li>
-          <li>Built the React.js frontend: login/register, product listing with search and filter, product detail pages, and cart/checkout UI.</li>
-        </ul>
+      <dl class="pstory">
+        <div><dt>Problem</dt><dd>Local farmers need a direct, fair route to buyers, without middlemen taking a cut of the price.</dd></div>
+        <div><dt>What I built</dt><dd><ul>
+          <li>A RESTful Node.js/Express backend with 25+ endpoints for authentication, products, cart, orders, payments and admin.</li>
+          <li>JWT authentication with bcrypt hashing, RegEx input validation and role‑based access for Farmer, Buyer and Admin.</li>
+          <li>8 MongoDB collections (User, Product, Order, Cart, OrderItem, Review, Payment, Delivery) with Mongoose references.</li>
+          <li>Cloudinary image uploads via Multer, Khalti payments, and a React.js storefront with search, filters, cart and checkout.</li>
+        </ul></dd></div>
+        <div><dt>Tech</dt><dd><ul class="stack"><li>Node.js</li><li>Express.js</li><li>React.js</li><li>MongoDB</li><li>JWT</li><li>Cloudinary</li><li>Khalti</li></ul></dd></div>
+        <div><dt>Result</dt><dd>Delivered with a team of 8: a working marketplace with role‑based access for three user types and secure digital checkout.</dd></div>
+      </dl>
+      <div class="p-links">
+        <a class="btn small" href="#TODO-krishi-live-url" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" focusable="false"><use href="#send"/></svg> Live demo</a>
+        <a class="btn small ghost" href="#TODO-krishi-github-url" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" focusable="false"><use href="#gh"/></svg> GitHub</a>
+      </div>
+    </div>
+  </article>
+
+  <h3 class="group-title reveal">More projects</h3>
+  <div class="projects-row more">
+    <article class="project wide reveal" aria-labelledby="p-bcd">
+      <figure class="p-media">
+        <img src="images/projects/breast-cancer-detection-1200.webp" srcset="images/projects/breast-cancer-detection-600.webp 600w, images/projects/breast-cancer-detection-1200.webp 1200w" sizes="(max-width:980px) 92vw, 560px" width="1200" height="600" loading="lazy" decoding="async" alt="Illustration of stained breast-tissue slide under a magnifier with a highlighted malignant region and a neural-network diagram. TODO: replace with a real result screenshot.">
+        <figcaption class="p-year">2023</figcaption>
+      </figure>
+      <div class="p-body">
+        <h3 id="p-bcd">Breast Cancer Detection System</h3>
+        <p class="sub">Deep learning on whole‑mount slide images</p>
+        <dl class="pstory">
+          <div><dt>Problem</dt><dd>Find malignant invasive ductal carcinoma (IDC) regions in whole‑mount breast‑tissue slide images automatically.</dd></div>
+          <div><dt>What I built</dt><dd>A pipeline that preprocesses and augments slide images, then trains CNN architectures and a customised ResNet50 transfer‑learning model, evaluated with standard performance metrics.</dd></div>
+          <div><dt>Tech</dt><dd><ul class="stack"><li>Python</li><li>TensorFlow</li><li>CNN</li><li>OpenCV</li><li>ResNet50</li></ul></dd></div>
+          <div><dt>Result</dt><dd>High accuracy in detecting malignant cells.</dd></div>
+        </dl>
+        <div class="p-links">
+          <a class="btn small" href="#TODO-bcd-live-url" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" focusable="false"><use href="#send"/></svg> Live demo</a>
+          <a class="btn small ghost" href="#TODO-bcd-github-url" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" focusable="false"><use href="#gh"/></svg> GitHub</a>
+        </div>
       </div>
     </article>
-    <article class="project reveal tilt" data-cat="ml">
-      <div class="p-cover photo"><img src="images/breast-cancer-detection.svg" alt="Microscope view of stained breast tissue with a detected malignant region and a neural network diagram" loading="lazy"><span class="p-year">2023</span></div>
-      <h4>Breast Cancer Detection System</h4>
-      <p class="sub">Deep learning on whole‑mount slide images</p>
-      <p>Deep learning‑based system for detecting breast cancer (IDC) from whole‑mount slide images using CNNs and transfer learning.</p>
-      <div class="stack"><span>Python</span><span>TensorFlow</span><span>CNN</span><span>OpenCV</span><span>ResNet50</span></div>
-      <button class="more" data-open>View details <svg class="i"><use href="#arrow"/></svg></button>
-      <div class="details" hidden>
-        <ul>
-          <li>Performed data preprocessing, augmentation and model training using CNN architectures and customized ResNet50 transfer learning.</li>
-          <li>Evaluated model performance metrics and achieved high accuracy in malignant cancer cell detection.</li>
-        </ul>
-      </div>
-    </article>
-    <article class="project reveal tilt" data-cat="fullstack">
-      <div class="p-cover photo"><img src="images/hotel-booking.svg" alt="Hotel building at dusk with a room booking calendar card" loading="lazy"><span class="p-year">2022</span></div>
-      <h4>Hotel Booking Management System</h4>
-      <p class="sub">Reservations &amp; travel packages</p>
-      <p>Full‑stack web application for hotel reservations and travel package management.</p>
-      <div class="stack"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span></div>
-      <button class="more" data-open>View details <svg class="i"><use href="#arrow"/></svg></button>
-      <div class="details" hidden>
-        <ul>
-          <li>Implemented user authentication, real‑time booking and database‑driven backend logic.</li>
-          <li>Managed hotel rooms, guides and travel packages using structured relational database design.</li>
-        </ul>
-      </div>
-    </article>
-    <article class="project reveal tilt" data-cat="fullstack">
-      <div class="p-cover photo"><img src="images/blog-application.svg" alt="Laptop showing a blog post on a desk with coffee and a plant" loading="lazy"><span class="p-year">2022</span></div>
-      <h4>Blog Application</h4>
-      <p class="sub">Django publishing platform</p>
-      <p>A user‑friendly blog platform for creating, reading and managing posts with full CRUD functionality.</p>
-      <div class="stack"><span>Django</span><span>Bootstrap</span></div>
-      <button class="more" data-open>View details <svg class="i"><use href="#arrow"/></svg></button>
-      <div class="details" hidden>
-        <ul>
-          <li>Implemented backend logic with Django and a responsive Bootstrap UI.</li>
-          <li>Deployed to production.</li>
-        </ul>
+
+    <!-- ===== EMPTY CARD TEMPLATE: event ticketing system (MERN + Redis + BullMQ) =====
+         Fill in the placeholders, replace the .p-media.empty block with an <img srcset> like the cards above,
+         then delete the `hidden` attribute to publish it. -->
+    <article class="project wide is-template reveal" aria-labelledby="p-ticket" hidden>
+      <figure class="p-media empty"><span>Screenshot coming soon</span><figcaption class="p-year"><mark class="ph">[YEAR]</mark></figcaption></figure>
+      <div class="p-body">
+        <h3 id="p-ticket"><mark class="ph">[PROJECT NAME]</mark></h3>
+        <p class="sub">High‑concurrency event ticketing system</p>
+        <dl class="pstory">
+          <div><dt>Problem</dt><dd><mark class="ph">[ADD PROBLEM: what goes wrong when many people buy tickets at once?]</mark></dd></div>
+          <div><dt>What I built</dt><dd><ul>
+            <li><mark class="ph">[ADD: what you built with MERN]</mark></li>
+            <li><mark class="ph">[ADD: how Redis is used, e.g. seat locking or caching]</mark></li>
+            <li><mark class="ph">[ADD: how BullMQ queues are used, e.g. booking or email jobs]</mark></li>
+          </ul></dd></div>
+          <div><dt>Tech</dt><dd><ul class="stack"><li>MongoDB</li><li>Express.js</li><li>React.js</li><li>Node.js</li><li>Redis</li><li>BullMQ</li></ul></dd></div>
+          <div><dt>Result</dt><dd><mark class="ph">[ADD NUMBER: e.g. concurrent users or requests/sec tested]</mark></dd></div>
+        </dl>
+        <div class="p-links">
+          <a class="btn small" href="#TODO-ticketing-live-url" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" focusable="false"><use href="#send"/></svg> Live demo</a>
+          <a class="btn small ghost" href="#TODO-ticketing-github-url" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" focusable="false"><use href="#gh"/></svg> GitHub</a>
+        </div>
       </div>
     </article>
   </div>
-  <p class="note reveal">More code on <a href="https://github.com/RaymonMaharjan" target="_blank" rel="noopener">github.com/RaymonMaharjan</a></p>
+
+  <!-- Earlier work -->
+  <h3 class="group-title reveal">Earlier work</h3>
+  <div class="projects-row earlier">
+    <article class="project reveal" aria-labelledby="p-hotel">
+      <figure class="p-media">
+        <img src="images/projects/hotel-booking-1200.webp" srcset="images/projects/hotel-booking-600.webp 600w, images/projects/hotel-booking-1200.webp 1200w" sizes="(max-width:980px) 92vw, 560px" width="1200" height="600" loading="lazy" decoding="async" alt="Illustration of a hotel at dusk with a room-booking calendar card. TODO: replace with a real screenshot.">
+        <figcaption class="p-year">2022</figcaption>
+      </figure>
+      <div class="p-body">
+        <h3 id="p-hotel">Hotel Booking Management System</h3>
+        <p class="sub">Reservations &amp; travel packages · PHP</p>
+        <dl class="pstory">
+          <div><dt>Problem</dt><dd>Manage hotel rooms, guides and travel packages, and let guests reserve online.</dd></div>
+          <div><dt>What I built</dt><dd>User authentication, real‑time booking and database‑driven backend logic on a structured relational schema.</dd></div>
+          <div><dt>Tech</dt><dd><ul class="stack"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>MySQL</li></ul></dd></div>
+          <div><dt>Result</dt><dd>A complete full‑stack booking flow.</dd></div>
+        </dl>
+        <div class="p-links">
+          <a class="btn small" href="#TODO-hotel-live-url" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" focusable="false"><use href="#send"/></svg> Live demo</a>
+          <a class="btn small ghost" href="#TODO-hotel-github-url" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" focusable="false"><use href="#gh"/></svg> GitHub</a>
+        </div>
+      </div>
+    </article>
+    <article class="project reveal" aria-labelledby="p-blog">
+      <figure class="p-media">
+        <img src="images/projects/blog-application-1200.webp" srcset="images/projects/blog-application-600.webp 600w, images/projects/blog-application-1200.webp 1200w" sizes="(max-width:980px) 92vw, 560px" width="1200" height="600" loading="lazy" decoding="async" alt="Illustration of a laptop showing a blog post, next to a coffee cup and a plant. TODO: replace with a real screenshot.">
+        <figcaption class="p-year">2022</figcaption>
+      </figure>
+      <div class="p-body">
+        <h3 id="p-blog">Blog Application</h3>
+        <p class="sub">Django publishing platform</p>
+        <dl class="pstory">
+          <div><dt>Problem</dt><dd>Give writers a simple place to create, read and manage posts.</dd></div>
+          <div><dt>What I built</dt><dd>A blog with full CRUD, Django backend logic and a responsive Bootstrap interface.</dd></div>
+          <div><dt>Tech</dt><dd><ul class="stack"><li>Django</li><li>Bootstrap</li></ul></dd></div>
+          <div><dt>Result</dt><dd>Deployed to production.</dd></div>
+        </dl>
+        <div class="p-links">
+          <a class="btn small" href="#TODO-blog-live-url" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" focusable="false"><use href="#send"/></svg> Live demo</a>
+          <a class="btn small ghost" href="#TODO-blog-github-url" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" focusable="false"><use href="#gh"/></svg> GitHub</a>
+        </div>
+      </div>
+    </article>
+  </div>
+  <p class="note reveal">More code on <a href="https://github.com/RaymonMaharjan" target="_blank" rel="noopener noreferrer">github.com/RaymonMaharjan</a></p>
   </div>
 </section>
 
-<!-- SKILLS -->
-<section id="skills">
-  <div class="sec-head reveal" data-word="Skills"><span class="eyebrow"><svg class="i"><use href="#wrench"/></svg> Skills</span><h3>My technical <span class="grad">toolkit</span></h3><div class="tripundra"><i></i><i></i><i></i><u></u></div></div>
-  <div class="logo-wall reveal" id="logoWall">
-    <span>React.js</span><span>Next.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Django</span><span>Python</span><span>JavaScript</span><span>PostgreSQL</span><span>MySQL</span><span>Tailwind CSS</span><span>Bootstrap</span><span>TensorFlow</span><span>OpenCV</span><span>Git</span><span>GitHub</span><span>Vercel</span><span>Netlify</span>
-  </div>
-  <div class="skill-grid">
-    <div class="skill reveal"><div class="s-head"><span class="ico"><svg class="i"><use href="#code"/></svg></span><h4>Languages</h4></div><div class="stack"><span>Python</span><span>JavaScript</span><span>C</span><span>C++</span></div></div>
-    <div class="skill reveal"><div class="s-head"><span class="ico"><svg class="i"><use href="#server"/></svg></span><h4>Back‑End</h4></div><div class="stack"><span>Node.js</span><span>Express.js</span><span>Django</span><span>REST API</span><span>JWT Auth</span><span>bcrypt</span></div></div>
-    <div class="skill reveal"><div class="s-head"><span class="ico"><svg class="i"><use href="#layers"/></svg></span><h4>Front‑End</h4></div><div class="stack"><span>React.js</span><span>Next.js</span><span>HTML5</span><span>CSS3</span><span>Tailwind CSS</span><span>Bootstrap</span></div></div>
-    <div class="skill reveal"><div class="s-head"><span class="ico"><svg class="i"><use href="#folder"/></svg></span><h4>Databases</h4></div><div class="stack"><span>MongoDB (Mongoose)</span><span>PostgreSQL</span><span>MySQL</span><span>SQL</span></div></div>
-    <div class="skill reveal"><div class="s-head"><span class="ico"><svg class="i"><use href="#globe"/></svg></span><h4>Tools &amp; Cloud</h4></div><div class="stack"><span>Git</span><span>GitHub</span><span>Vercel</span><span>Netlify</span><span>Render</span><span>Cloudinary</span><span>Khalti</span><span>Multer</span></div></div>
-    <div class="skill reveal"><div class="s-head"><span class="ico"><svg class="i"><use href="#heart"/></svg></span><h4>Soft Skills</h4></div><div class="stack"><span>Communication &amp; Teamwork</span><span>Quick Learner</span><span>Time Management</span><span>Adaptability</span></div></div>
+<!-- ============ SKILLS (categorised, in two groups; soft-skills block removed) ============
+     CONFIRM the grouping below is accurate before publishing. -->
+<section id="skills" aria-labelledby="h-skills">
+  <div class="sec-head reveal" data-word="Skills"><p class="eyebrow"><svg class="i" aria-hidden="true" focusable="false"><use href="#wrench"/></svg> Skills</p><h2 id="h-skills">My technical <span class="grad">toolkit</span></h2><div class="tripundra" aria-hidden="true"><i></i><i></i><i></i><u></u></div></div>
+  <div class="skills-grid">
+    <article class="skill-panel reveal">
+      <h3>Daily use</h3>
+      <p class="sp-sub">The core of my current stack</p>
+      <dl>
+        <div class="skill-cat"><dt>Languages</dt><dd><ul class="stack"><li>JavaScript</li></ul></dd></div>
+        <div class="skill-cat"><dt>Back‑end</dt><dd><ul class="stack"><li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>JWT &amp; bcrypt</li></ul></dd></div>
+        <div class="skill-cat"><dt>Front‑end</dt><dd><ul class="stack"><li>React.js</li><li>Next.js</li><li>HTML5</li><li>CSS3</li><li>Tailwind CSS</li></ul></dd></div>
+        <div class="skill-cat"><dt>Databases</dt><dd><ul class="stack"><li>MongoDB</li></ul></dd></div>
+        <div class="skill-cat"><dt>Tools &amp; cloud</dt><dd><ul class="stack"><li>Git</li><li>GitHub</li><li>Vercel</li></ul></dd></div>
+      </dl>
+    </article>
+    <article class="skill-panel reveal">
+      <h3>Familiar with</h3>
+      <p class="sp-sub">Used on projects and coursework</p>
+      <dl>
+        <div class="skill-cat"><dt>Languages</dt><dd><ul class="stack"><li>Python</li><li>C</li><li>C++</li><li>PHP</li></ul></dd></div>
+        <div class="skill-cat"><dt>Back‑end</dt><dd><ul class="stack"><li>Django</li></ul></dd></div>
+        <div class="skill-cat"><dt>Front‑end</dt><dd><ul class="stack"><li>Bootstrap</li></ul></dd></div>
+        <div class="skill-cat"><dt>Databases</dt><dd><ul class="stack"><li>PostgreSQL</li><li>MySQL</li></ul></dd></div>
+        <div class="skill-cat"><dt>Machine learning</dt><dd><ul class="stack"><li>TensorFlow</li><li>OpenCV</li><li>CNN / ResNet50</li></ul></dd></div>
+        <div class="skill-cat"><dt>Tools &amp; cloud</dt><dd><ul class="stack"><li>Netlify</li><li>Render</li><li>Cloudinary</li><li>Khalti API</li><li>Multer</li></ul></dd></div>
+      </dl>
+    </article>
   </div>
 </section>
 
-<!-- EDUCATION -->
-<section id="education" class="alt">
+<!-- ============ EDUCATION (CGPA appears only here) ============ -->
+<section id="education" class="alt" aria-labelledby="h-edu">
   <div class="inner">
-  <div class="sec-head reveal" data-word="Education"><span class="eyebrow"><svg class="i"><use href="#cap"/></svg> Education &amp; Credentials</span><h3>Academic <span class="grad">foundation</span></h3><div class="tripundra"><i></i><i></i><i></i><u></u></div></div>
+  <div class="sec-head reveal" data-word="Education"><p class="eyebrow"><svg class="i" aria-hidden="true" focusable="false"><use href="#cap"/></svg> Education &amp; Credentials</p><h2 id="h-edu">Academic <span class="grad">foundation</span></h2><div class="tripundra" aria-hidden="true"><i></i><i></i><i></i><u></u></div></div>
   <div class="edu">
     <article class="card reveal edu-card">
-      <svg class="bgicon i"><use href="#cap"/></svg>
-      <div class="meta"><span class="tag">Degree</span><time>2019 – 2023</time></div>
-      <h4>Bachelor of Computer Engineering</h4>
+      <svg class="bgicon i" aria-hidden="true" focusable="false"><use href="#cap"/></svg>
+      <div class="meta"><span class="tag">Degree</span><time datetime="2019/2023">2019 – 2023</time></div>
+      <h3>Bachelor of Computer Engineering</h3>
       <p class="org">Pokhara University (Cosmos College, Lalitpur)</p>
       <div class="cgpa"><b>3.57</b><span>/ 4.00 CGPA</span></div>
       <p class="cw">Coursework: Data Structures &amp; Algorithms, OOP, DBMS, Operating Systems, Cloud Computing, Computer Networking.</p>
     </article>
-    <article class="cert reveal"><div class="ico"><svg class="i"><use href="#award"/></svg></div><div><span class="tag">Certification</span><h4>Nepal Engineering Council (NEC)</h4><p>Registered engineer · January 2025</p></div></article>
+    <article class="cert reveal"><div class="ico"><svg class="i" aria-hidden="true" focusable="false"><use href="#award"/></svg></div><div><span class="tag">Certification</span><h3>Nepal Engineering Council (NEC)</h3><p>Registered engineer · January 2025</p></div></article>
   </div>
   </div>
 </section>
 
-<!-- CONTACT -->
-<section id="contact">
-  <div class="sec-head reveal" data-word="Contact"><span class="eyebrow"><svg class="i"><use href="#send"/></svg> Contact</span><h3>Let's build <span class="grad">something meaningful</span></h3><div class="tripundra"><i></i><i></i><i></i><u></u></div></div>
+<!-- ============ CONTACT ============
+     Form: Formspree. Replace FORMSPREE_FORM_ID (in the action below) with your form ID, e.g. xyzabcde -->
+<section id="contact" aria-labelledby="h-contact">
+  <div class="sec-head reveal" data-word="Contact"><p class="eyebrow"><svg class="i" aria-hidden="true" focusable="false"><use href="#send"/></svg> Contact</p><h2 id="h-contact">Let's build <span class="grad">something meaningful</span></h2><div class="tripundra" aria-hidden="true"><i></i><i></i><i></i><u></u></div></div>
   <div class="contact-wrap reveal">
-    <div class="c-banner"><img src="images/photo.jpeg" alt="" loading="lazy"><div class="c-cap"><b>Namaste 🙏</b><span>Let's talk about your next project or role.</span></div></div>
+    <div class="c-banner">
+      <img src="images/banner-1200.webp" srcset="images/banner-800.webp 800w, images/banner-1200.webp 1200w" sizes="(max-width:1160px) 100vw, 1160px" width="1200" height="558" loading="lazy" decoding="async" alt="">
+      <div class="c-cap"><b>Namaste</b><span>Let's talk about your next project or role.</span></div>
+    </div>
     <div class="contact">
       <div class="contact-info">
-        <div class="c-row"><span><svg class="i"><use href="#mail"/></svg></span><a href="mailto:raymonmaharjan4@gmail.com">raymonmaharjan4@gmail.com</a><button class="copy" id="copy" type="button">Copy</button></div>
-        <a class="c-row" href="tel:+9779762857101"><span><svg class="i"><use href="#phone"/></svg></span>+977 9762857101</a>
-        <div class="c-row"><span><svg class="i"><use href="#pin"/></svg></span>Kathmandu, Nepal</div>
-        <a class="c-row" href="https://github.com/RaymonMaharjan" target="_blank" rel="noopener"><span><svg class="i fill"><use href="#gh"/></svg></span>github.com/RaymonMaharjan</a>
-        <a class="c-row" href="https://linkedin.com/in/raymond-maharjan-564801328" target="_blank" rel="noopener"><span><svg class="i fill"><use href="#in"/></svg></span>LinkedIn profile</a>
+        <div class="c-row"><span class="ico"><svg class="i" aria-hidden="true" focusable="false"><use href="#mail"/></svg></span><a href="mailto:raymonmaharjan4@gmail.com">raymonmaharjan4@gmail.com</a><button class="copy" id="copy" type="button" aria-label="Copy email address">Copy</button></div>
+        <!-- Phone number intentionally NOT shown in the HTML (scraper protection): -->
+        <div class="c-row"><span class="ico"><svg class="i" aria-hidden="true" focusable="false"><use href="#phone"/></svg></span><span class="c-note">Phone number available on request. <a class="link" href="mailto:raymonmaharjan4@gmail.com?subject=Phone%20number%20request&amp;body=Hello%20Raymond%2C%0A%0ACould%20you%20please%20share%20your%20phone%20number%3F%0A%0AMy%20name%3A%20%0AOrganisation%3A%20">Request it by email</a></span></div>
+        <div class="c-row"><span class="ico"><svg class="i" aria-hidden="true" focusable="false"><use href="#pin"/></svg></span>Kathmandu, Nepal</div>
+        <div class="c-row"><span class="ico"><svg class="i" aria-hidden="true" focusable="false"><use href="#gh"/></svg></span><a href="https://github.com/RaymonMaharjan" target="_blank" rel="noopener noreferrer">github.com/RaymonMaharjan</a></div>
+        <div class="c-row"><span class="ico"><svg class="i" aria-hidden="true" focusable="false"><use href="#in"/></svg></span><a href="https://www.linkedin.com/in/raymond-maharjan-564801328" target="_blank" rel="noopener noreferrer">LinkedIn profile</a></div>
       </div>
-      <form id="form" class="form">
-        <label>Name<input name="name" required autocomplete="name" placeholder="Your name"></label>
-        <label>Email<input name="email" type="email" required autocomplete="email" placeholder="you@example.com"></label>
-        <label>Message<textarea name="message" rows="4" required placeholder="How can I help?"></textarea></label>
-        <button class="btn" type="submit"><svg class="i"><use href="#send"/></svg> Send message</button>
-        <p class="hint">Opens your email app with the message ready to send.</p>
+
+      <form id="form" class="form" action="https://formspree.io/f/FORMSPREE_FORM_ID" method="POST" novalidate>
+        <p class="hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+        <input type="hidden" name="_subject" value="New message from raymondmaharjan.com.np">
+        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" required minlength="2" maxlength="80" autocomplete="name" placeholder="Your name" aria-describedby="e-name"><p class="field-err" id="e-name" role="alert"></p></div>
+        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" required maxlength="120" autocomplete="email" placeholder="you@example.com" aria-describedby="e-email"><p class="field-err" id="e-email" role="alert"></p></div>
+        <div class="field"><label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="5" required minlength="10" maxlength="3000" placeholder="How can I help?" aria-describedby="e-msg"></textarea><p class="field-err" id="e-msg" role="alert"></p></div>
+        <button class="btn" type="submit" id="send-btn"><svg class="i" aria-hidden="true" focusable="false"><use href="#send"/></svg><span class="btn-label">Send message</span></button>
+        <p class="form-status" id="status" role="status" aria-live="polite"></p>
       </form>
     </div>
   </div>
@@ -368,17 +479,13 @@
 </main>
 
 <footer>
-  <div class="f-om">ॐ</div>
-  <p class="f-mantra">ॐ नमः शिवाय</p>
-  <p>© <span id="year"></span> Raymond Maharjan · Kathmandu, Nepal</p>
+  <div class="f-om" aria-hidden="true" lang="sa">ॐ</div>
+  <p class="f-mantra" lang="sa">ॐ नमः शिवाय</p>
+  <p>© <span id="year">2026</span> Raymond Maharjan · Kathmandu, Nepal</p>
   <a href="#home" class="top">Back to top ↑</a>
 </footer>
 
-<dialog id="dlg">
-  <button class="x" id="dlgx" aria-label="Close">✕</button>
-  <div id="dlgbody"></div>
-</dialog>
-<div class="toast" id="toast" role="status"></div>
-<script src="script.js"></script>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js" defer></script>
 </body>
 </html>
