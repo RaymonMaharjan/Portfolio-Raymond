@@ -49,7 +49,7 @@
   const readIndex = async () => { try { return JSON.parse(await getText('writing/posts.json')); } catch (e) { return []; } };
   const writeIndex = idx => ({ path: 'writing/posts.json', content: JSON.stringify(idx.sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title)), null, 2) + '\n' });
   const sitemapChange = idx => ({ path: 'sitemap.xml', content: R.sitemapXml(idx) });
-  const template = async () => (await fetch('../writing/post-template.html', { cache: 'no-store' })).text();
+  const template = async () => (await fetch('/writing/post-template.html', { cache: 'no-store' })).text();
 
   /* ---------- sign in ---------- */
   $('#owner').value = cfg.owner; $('#repo').value = cfg.repo;
@@ -120,7 +120,7 @@
   const collect = () => ({ title: F('title').value.trim(), date: F('date').value || today(), summary: F('summary').value.trim(), tags: F('tags').value.trim(), cover: current ? current.cover : '', draft: false, body: F('body').value });
   function preview() {
     const p = collect();
-    $('#preview').innerHTML = `<h1 class="pv-title">${R.esc(p.title || 'Your title')}</h1>${p.summary ? `<p class="post-lead">${R.esc(p.summary)}</p>` : ''}` + (p.body.trim() ? R.mdToHtml(p.body, { prefix: '../' }) : '<p><em>Start writing on the left…</em></p>');
+    $('#preview').innerHTML = `<h1 class="pv-title">${R.esc(p.title || 'Your title')}</h1>${p.summary ? `<p class="post-lead">${R.esc(p.summary)}</p>` : ''}` + (p.body.trim() ? R.mdToHtml(p.body, { prefix: '/' }) : '<p><em>Start writing on the left…</em></p>');
     const w = (p.body.match(/\S+/g) || []).length; $('#count').textContent = `${w} words · ${R.minutes(p.body)} min read`;
   }
   function touch() {
