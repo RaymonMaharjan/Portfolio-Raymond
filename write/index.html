@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Write — Raymond Maharjan</title>
+<script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../writing/writing.css">
+<style>
+  .w-top{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 24px;background:var(--card);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+  .brand{display:flex;align-items:center;gap:10px;font:600 1.15rem 'Fraunces',serif}.brand i{font:normal 1.5rem 'Tiro Devanagari Sanskrit',serif;color:var(--saffron-ink)}
+  .brand small{font:400 .78rem 'Inter';color:var(--muted)}
+  .top-actions{display:flex;gap:10px;flex-wrap:wrap}
+  .top-actions a,.top-actions button{padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font:500 .84rem 'Inter';cursor:pointer}
+  .top-actions a:hover,.top-actions button:hover{border-color:var(--saffron);color:var(--saffron-ink)}
+  .card-box{max-width:640px;margin:60px auto;padding:34px;border-radius:28px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow)}
+  .card-box h1{font-size:1.9rem;margin-bottom:6px}.lead2{color:var(--muted);margin-bottom:18px}
+  .steps{display:grid;gap:12px;margin:0 0 22px;counter-reset:s;list-style:none;padding:0}
+  .steps li{counter-increment:s;position:relative;padding:12px 14px 12px 52px;border-radius:14px;background:var(--bg2);border:1px solid var(--line);font-size:.93rem}
+  .steps li::before{content:counter(s);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:var(--indigo);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.85rem}
+  :root[data-theme="dark"] .steps li::before{color:#0b0f26}
+  .steps a{color:var(--saffron-ink);border-bottom:1px solid currentColor}.steps code{background:var(--alt);padding:1px 6px;border-radius:6px;font-size:.85em}
+  .fld{display:grid;gap:6px;font-size:.84rem;color:var(--muted);font-weight:500}
+  .fld input,.fld textarea{width:100%;padding:12px 15px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font:inherit;font-size:.96rem}
+  .fld input:focus,.fld textarea:focus{outline:2px solid var(--focus);outline-offset:1px;border-color:var(--saffron)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .err{color:#c2255c;font-size:.9rem;min-height:1.2em;margin-top:8px}
+  .small-note{font-size:.82rem;color:var(--muted);margin-top:14px}
+  .layout{display:grid;grid-template-columns:270px minmax(0,1fr);gap:24px;max-width:1400px;margin:0 auto;padding:24px}
+  .side{position:sticky;top:78px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;padding:16px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+  .side .btn{width:100%;margin-bottom:14px}
+  .side h2{font:600 .72rem 'Inter';letter-spacing:.14em;text-transform:uppercase;color:var(--saffron-ink);margin:6px 4px}
+  .pitem{display:block;width:100%;text-align:left;padding:10px 12px;border-radius:12px;border:1px solid transparent;background:none;color:var(--ink);cursor:pointer;font:inherit}
+  .pitem:hover{background:var(--alt)}.pitem.on{background:var(--alt);border-color:var(--saffron)}
+  .pitem b{display:block;font-size:.9rem;font-weight:600;line-height:1.3}.pitem small{color:var(--muted);font-size:.76rem}
+  .muted{color:var(--muted);font-size:.9rem}
+  #welcome{padding:46px 30px;text-align:center;border-radius:26px;background:var(--card);border:1px solid var(--line)}
+  #welcome h2{font-size:1.9rem;margin-bottom:8px}#welcome p{color:var(--muted);max-width:520px;margin:0 auto 20px}
+  #editor{display:grid;gap:16px}
+  .e-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.e-head h2{font-size:1.5rem}
+  .e-btns{display:flex;gap:10px;flex-wrap:wrap}
+  .btn.sec{background:var(--bg2);color:var(--ink);border:1px solid var(--line);box-shadow:none}
+  .btn.danger{background:none;color:#c2255c;border:1px solid #c2255c;box-shadow:none}.btn.danger:hover{background:#c2255c;color:#fff}
+  .panel{padding:20px;border-radius:22px;background:var(--card);border:1px solid var(--line);display:grid;gap:14px}
+  .titlebox input{font:600 1.6rem 'Fraunces',serif;padding:14px 16px}
+  details.opts{border:1px dashed var(--line);border-radius:14px;padding:4px 14px}
+  details.opts summary{cursor:pointer;padding:10px 0;font-weight:500;font-size:.9rem;color:var(--indigo)}
+  details.opts>div{display:grid;gap:14px;padding-bottom:14px}
+  .toolbar{display:flex;flex-wrap:wrap;gap:6px;padding:8px;border-radius:14px;background:var(--alt)}
+  .toolbar button{min-width:38px;padding:8px 12px;border-radius:9px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font:600 .85rem 'Inter';cursor:pointer}
+  .toolbar button:hover{border-color:var(--saffron);color:var(--saffron-ink)}.toolbar .sp{width:1px;background:var(--line);margin:2px 4px}
+  .mtabs{display:none;gap:8px}.mtab{flex:1;padding:9px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--muted);font:500 .88rem 'Inter';cursor:pointer}
+  .mtab.on{background:var(--indigo);color:#fff;border-color:var(--indigo)}:root[data-theme="dark"] .mtab.on{color:#0b0f26}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  #f-body{min-height:540px;resize:vertical;font:1.02rem/1.8 'Inter';padding:16px;border-radius:16px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);width:100%}
+  #f-body:focus{outline:2px solid var(--focus);outline-offset:1px;border-color:var(--saffron)}
+  .pv-label{font:600 .72rem 'Inter';letter-spacing:.14em;text-transform:uppercase;color:var(--saffron-ink);margin-bottom:8px}
+  .pv-wrap{border-radius:16px;border:1px solid var(--line);background:var(--bg2);padding:18px 22px;max-height:660px;overflow:auto}
+  .pv-wrap .prose{font-size:1rem}.pv-title{font-size:1.7rem;margin-bottom:8px}
+  .count{font-size:.82rem;color:var(--muted)}
+  .live{display:block;padding:12px 16px;border-radius:14px;background:rgba(34,160,90,.12);border:1px solid #1a7f46;font-weight:500;word-break:break-all}
+  .help{font-size:.88rem;color:var(--muted);line-height:1.8}.help code{background:var(--alt);padding:1px 6px;border-radius:6px}
+  .busy{position:fixed;left:50%;top:76px;transform:translateX(-50%);z-index:300;padding:9px 20px;border-radius:999px;background:var(--indigo);color:#fff;font-size:.88rem}
+  :root[data-theme="dark"] .busy{color:#0b0f26}
+  [hidden]{display:none!important}
+  @media(max-width:980px){.layout{grid-template-columns:1fr;padding:16px}.side{position:static;max-height:none}.mtabs{display:flex}.split{grid-template-columns:1fr}.split[data-view="write"] .pv-col{display:none}.split[data-view="preview"] .wr-col{display:none}.row2{grid-template-columns:1fr}}
+</style>
+</head>
+<body class="writing-page" style="padding:0">
+<div class="bg-shiva" aria-hidden="true"></div>
+
+<!-- ============ FIRST-TIME SETUP ============ -->
+<main id="login" class="card-box">
+  <h1>Write</h1>
+  <p class="lead2">Write articles here and press <b>Publish</b>. One-time setup (about 2 minutes):</p>
+  <ol class="steps">
+    <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">GitHub → New fine-grained token</a> (sign in if asked).</li>
+    <li><b>Token name:</b> “Write”. <b>Expiration:</b> the longest option. <b>Repository access:</b> “Only select repositories” → choose your portfolio repository.</li>
+    <li>Under <b>Permissions → Repository permissions</b>, set <code>Contents</code> to <b>Read and write</b>, then click <b>Generate token</b>.</li>
+    <li><b>Copy</b> the token (it starts with <code>github_pat_</code>) and paste it below.</li>
+  </ol>
+  <form id="loginForm" style="display:grid;gap:14px">
+    <label class="fld">Token<input id="token" type="password" required autocomplete="off" placeholder="github_pat_…"></label>
+    <div class="row2"><label class="fld">GitHub username<input id="owner" required></label><label class="fld">Repository name<input id="repo" required></label></div>
+    <button class="btn" type="submit">Sign in</button>
+    <p class="err" id="loginErr" role="alert"></p>
+  </form>
+  <p class="small-note">Your token is saved only in this browser and is sent only to GitHub. Without it, nobody can change your site. Use “Sign out” on shared computers.</p>
+</main>
+
+<!-- ============ WRITING STUDIO ============ -->
+<div id="app" hidden>
+  <header class="w-top">
+    <div class="brand"><i aria-hidden="true">ॐ</i> Write <small id="repoName"></small></div>
+    <div class="top-actions">
+      <a href="../writing/" target="_blank" rel="noopener">View my writing ↗</a>
+      <button id="theme" type="button">Night / Day</button>
+      <button id="signOut" type="button">Sign out</button>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="side">
+      <button class="btn" id="newPost" type="button">＋ New article</button>
+      <h2>Your articles</h2>
+      <div id="postList"></div>
+    </aside>
+    <section>
+      <div id="welcome">
+        <h2>Namaste</h2>
+        <p>Click <b>New article</b> to write something, or pick an article on the left to edit it. When you press <b>Publish</b>, your website updates by itself in about a minute.</p>
+        <button class="btn" id="newPost2" type="button">＋ Write a new article</button>
+      </div>
+      <form id="editor" hidden onsubmit="return false">
+        <div class="e-head">
+          <h2 id="editTitle">New article</h2>
+          <div class="e-btns">
+            <button class="btn danger small" id="delete" type="button" hidden>Delete</button>
+            <button class="btn sec small" id="saveDraft" type="button">Save as draft</button>
+            <button class="btn small" id="publish" type="button">Publish</button>
+          </div>
+        </div>
+        <a class="live" id="liveLink" href="#" target="_blank" rel="noopener" hidden></a>
+        <div class="panel">
+          <label class="fld titlebox">Title<input id="f-title" placeholder="What is your article about?" autocomplete="off"></label>
+          <label class="fld">Short summary (one or two sentences, shown on the article card)<input id="f-summary" maxlength="200" autocomplete="off"></label>
+          <details class="opts">
+            <summary>More options (topics, date, web address)</summary>
+            <div>
+              <label class="fld">Topics, separated by commas<input id="f-tags" placeholder="Career, Nepal"></label>
+              <div class="row2"><label class="fld">Date<input id="f-date" type="date"></label><label class="fld">Web address (made from the title)<input id="f-slug"></label></div>
+            </div>
+          </details>
+        </div>
+        <div class="panel">
+          <div class="toolbar" role="toolbar" aria-label="Formatting">
+            <button type="button" data-tool="h2" title="Big heading">Heading</button>
+            <button type="button" data-tool="bold" title="Bold"><b>B</b></button>
+            <button type="button" data-tool="italic" title="Italic"><i>I</i></button>
+            <button type="button" data-tool="link" title="Add a link">Link</button>
+            <span class="sp"></span>
+            <button type="button" data-tool="ul" title="Bullet list">• List</button>
+            <button type="button" data-tool="ol" title="Numbered list">1. List</button>
+            <button type="button" data-tool="quote" title="Quote">Quote</button>
+            <span class="sp"></span>
+            <button type="button" data-tool="image" title="Insert an image">Image</button>
+            <button type="button" data-tool="video" title="Embed a YouTube video">Video</button>
+            <input id="imgFile" type="file" accept="image/*" hidden>
+          </div>
+          <div class="mtabs"><button type="button" class="mtab on" data-view="write">Write</button><button type="button" class="mtab" data-view="preview">Preview</button></div>
+          <div class="split" id="split" data-view="write">
+            <div class="wr-col"><textarea id="f-body" placeholder="Start writing here. You can paste text from Word or Google Docs: each line becomes a paragraph."></textarea></div>
+            <div class="pv-col"><div class="pv-label">Live preview</div><div class="pv-wrap"><div class="prose" id="preview"></div></div></div>
+          </div>
+          <div class="count" id="count"></div>
+          <details class="opts"><summary>Formatting help</summary>
+            <p class="help">Every line is its own paragraph, so you can paste from any document.<br>
+            Headings: start a line with <code>## </code> &nbsp;·&nbsp; Bullets: start with <code>- </code> or <code>• </code> &nbsp;·&nbsp; Numbered list: <code>1. </code> <code>2. </code><br>
+            Quote: <code>&gt; </code> &nbsp;·&nbsp; Bold: <code>**word**</code> &nbsp;·&nbsp; Italic: <code>*word*</code> &nbsp;·&nbsp; Link: <code>[text](https://…)</code><br>
+            The toolbar buttons do all of this for you.</p>
+          </details>
+          <details class="opts"><summary>Tools</summary>
+            <div><p class="help">If you ever change the article design, this rebuilds every published article with the latest design.</p><button class="btn sec small" id="rebuild" type="button" style="justify-self:start">Rebuild all articles</button></div>
+          </details>
+        </div>
+      </form>
+    </section>
+  </div>
+</div>
+
+<div class="busy" id="busy" hidden>Working…</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="../writing/render.js"></script>
+<script src="write.js"></script>
+</body>
+</html>

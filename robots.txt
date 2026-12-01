@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /write/
 
 Sitemap: https://www.raymondmaharjan.com.np/sitemap.xml
