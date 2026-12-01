@@ -50,24 +50,15 @@
     'tailwind css': ['tailwindcss'], 'bootstrap': ['bootstrap'], 'git': ['git'], 'github': ['github', 1], 'vercel': ['vercel', 1],
     'tensorflow': ['tensorflow'], 'opencv': ['opencv'], 'php': ['php'], 'redis': ['redis']
   };
-  // injected in small time-sliced batches (~10 ms each) so no single task blocks the main thread
-  const chips = $$('.stack li');
-  let ci = 0;
-  const addIcons = () => {
-    const t0 = performance.now();
-    while (ci < chips.length && performance.now() - t0 < 10) {
-      const li = chips[ci++];
-      const hit = ICONS[li.textContent.trim().toLowerCase()];
-      if (!hit) continue;
-      const img = new Image(16, 16);
-      img.src = `images/tech/${hit[0]}.svg`; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
-      if (hit[1]) img.className = 'mono';          // dark logos get inverted in night mode
-      img.onerror = () => img.remove();
-      li.prepend(img);
-    }
-    if (ci < chips.length) setTimeout(addIcons, 16);
-  };
-  idle(addIcons);
+  idle(() => $$('.stack li').forEach(li => {
+    const hit = ICONS[li.textContent.trim().toLowerCase()];
+    if (!hit) return;
+    const img = new Image(16, 16);
+    img.src = `images/tech/${hit[0]}.svg`; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
+    if (hit[1]) img.className = 'mono';          // dark logos get inverted in night mode
+    img.onerror = () => img.remove();
+    li.prepend(img);
+  }));
 
   /* ---------- mobile menu ---------- */
   const burger = $('#burger'), menu = $('#menu');
@@ -228,16 +219,6 @@
       clearTimeout(timer); sendBtn.disabled = false; form.removeAttribute('aria-busy'); sendLabel.textContent = 'Send message'; spin.remove();
     }
   });
-
-  /* ---------- "Writing" strip: load its script only when the section is about to be seen ---------- */
-  const writingBox = $('[data-posts][data-lazy]');
-  if (writingBox) {
-    const loadWriting = () => { const s = document.createElement('script'); s.src = 'writing/writing.js'; document.body.appendChild(s); };
-    if (hasIO) {
-      const wio = new IntersectionObserver((es, o) => { if (es.some(e => e.isIntersecting)) { o.disconnect(); loadWriting(); } }, { rootMargin: '700px 0px' });
-      wio.observe(writingBox);
-    } else loadWriting();
-  }
 
   $('#year').textContent = new Date().getFullYear();
 
