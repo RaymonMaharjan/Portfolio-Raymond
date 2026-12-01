@@ -59,7 +59,7 @@
     $('#loginErr').textContent = ''; busy(true, 'Checking…');
     try {
       const r = await gh(repo(''));
-      if (!r.permissions || !r.permissions.push) throw new Error('This token can read the repository but not write to it. Set “Contents” to “Read and write”.');
+      if (r.permissions && r.permissions.push === false) throw new Error('This token can read the repository but not write to it. Set “Contents” to “Read and write”.');
       cfg.branch = r.default_branch || 'main';
       localStorage.setItem('write.token', token); localStorage.setItem('write.cfg', JSON.stringify(cfg));
       await start();
@@ -214,5 +214,6 @@
   });
 
   $('#theme').addEventListener('click', () => { const n = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = n; try { localStorage.setItem('theme', n); } catch (e) {} });
-  if (token) { busy(true, 'Signing in…'); gh(repo('')).then(start).catch(() => { token = ''; $('#loginErr').textContent = 'Your saved sign-in expired. Please paste a new token.'; }).finally(() => busy(false)); }
+  window.__writeReady = true;
+  if (token) { busy(true, 'Signing in…'); gh(repo('')).then(start).catch(err => { token = ''; try { localStorage.removeItem('write.token'); } catch (e) {} $('#loginErr').textContent = 'Your saved sign-in did not work (' + err.message + '). Please paste a new token.'; }).finally(() => busy(false)); }
 })();

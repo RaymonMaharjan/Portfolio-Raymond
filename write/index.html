@@ -81,7 +81,7 @@
     <li>Under <b>Permissions → Repository permissions</b>, set <code>Contents</code> to <b>Read and write</b>, then click <b>Generate token</b>.</li>
     <li><b>Copy</b> the token (it starts with <code>github_pat_</code>) and paste it below.</li>
   </ol>
-  <form id="loginForm" style="display:grid;gap:14px">
+  <form id="loginForm" method="post" onsubmit="return false" autocomplete="off" style="display:grid;gap:14px">
     <label class="fld">Token<input id="token" type="password" required autocomplete="off" placeholder="github_pat_…"></label>
     <div class="row2"><label class="fld">GitHub username<input id="owner" required></label><label class="fld">Repository name<input id="repo" required></label></div>
     <button class="btn" type="submit">Sign in</button>
@@ -173,5 +173,13 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="../writing/render.js"></script>
 <script src="write.js"></script>
+<script>
+/* If the editor script failed to start, say so clearly (and never let the form fall back to a plain page reload). */
+setTimeout(function () {
+  if (window.__writeReady) return;
+  var e = document.getElementById('loginErr');
+  if (e) e.textContent = 'The editor did not start in this browser. Press Ctrl+Shift+R to refresh, or try Chrome or Edge. Your token was NOT sent anywhere.';
+}, 2000);
+</script>
 </body>
 </html>
